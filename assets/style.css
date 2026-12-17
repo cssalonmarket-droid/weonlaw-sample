@@ -674,7 +674,11 @@ body[data-header="solid"] .header-tel { border-color: var(--line); color: var(--
   transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
 }
 .rotator__item.is-active { opacity: 1; transform: none; }
-.rotator__item.is-out { opacity: 0; transform: translateY(-100%); }
+.rotator__item.is-out {
+  opacity: 0;
+  transform: translateY(-80%);
+  transition: opacity 0.12s linear, transform 0.42s var(--ease);
+}
 
 .hero__actions { margin-top: 38px; }
 .hero__note {
