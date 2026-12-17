@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# 법무법인 위온 홈페이지 개편 제안용 샘플 robots.txt (2026-12-17)
+Sitemap: https://www.weonlaw.co.kr/sitemap.xml
+
+# AI 검색·인용용 문서 (표준 지시자는 아니지만 일부 크롤러·도구가 참고합니다)
+# https://www.weonlaw.co.kr/llms.txt
+# https://www.weonlaw.co.kr/llms-full.txt
+
+# 온라인상담 게시판은 비밀글·개인정보가 포함되어 색인에서 제외합니다.
+Disallow: /bbs/board.php?bo_table=online
