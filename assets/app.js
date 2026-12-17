@@ -419,11 +419,13 @@
       if (!tpl || !content) return;
       lastFocus = trigger;
       content.innerHTML = tpl.innerHTML;
+      var h = content.querySelector(".modal__title");
+      if (h && panel) panel.setAttribute("aria-label", h.textContent.replace(/\s+/g, " ").trim());
       modal.hidden = false;
       document.body.classList.add("is-locked");
       window.requestAnimationFrame(function () { modal.classList.add("is-open"); });
-      var h = $("[data-modal-focus]", content) || closeBtn;
-      window.setTimeout(function () { if (h) h.focus(); }, 60);
+      var focusEl = $("[data-modal-focus]", content) || closeBtn;
+      window.setTimeout(function () { if (focusEl) focusEl.focus(); }, 60);
     }
     function closeModal() {
       modal.classList.remove("is-open");
