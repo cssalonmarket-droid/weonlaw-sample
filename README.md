@@ -11,7 +11,7 @@
 | 항목 | 실제 사이트(weonlaw.co.kr) | 이 시안 |
 |---|---|---|
 | 본문 폰트 | Noto Sans KR, dotum, sans-serif · 15px · 자간 -0.5px | Noto Sans KR · 16px(모바일 15.5px) · 자간 -0.03em |
-| 제목 폰트 | Noto Serif KR (섹션 제목·배지) | Noto Serif KR 700 (모든 h1~h4) |
+| 제목 폰트 | Noto Serif KR (섹션 제목·배지) · 히어로는 Noto Sans KR 700 | 섹션 제목 Noto Serif KR 700, 홈 히어로 Noto Sans KR 700 |
 | 영문 라벨 | Outfit / Montserrat / Poppins (대문자·자간 넓게) | Outfit (eyebrow·숫자·전화번호) |
 | 기본 배경 | #ffffff | #ffffff |
 | 포인트(딥네이비) | #1c1d3b · #262b58 · 호버 #26266a | `--navy-800 #1c1d3b`, `--navy-700 #262b58` |
